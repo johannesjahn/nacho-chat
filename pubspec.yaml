@@ -3,7 +3,7 @@ description: A frontend for the chat-api
 
 publish_to: "none"
 
-version: 1.6.195+590
+version: 1.6.196+591
 
 environment:
   sdk: ">=3.7.0 <4.0.0"
